@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Payroll Management System</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <div class="container">
+        <header class="header">
+            <h1>Payroll Management System</h1>
+        </header>
+
+        <main>
+            <form id="payrollForm" novalidate>
+                <div class="field">
+                    <label for="empName">Employee Name</label>
+                    <input id="empName" name="empName" type="text" required />
+                </div>
+
+                <div class="field two-col">
+                    <div>
+                        <label for="month">Month</label>
+                        <select id="month" name="month">
+                            <option value="1" data-days="31">January</option>
+                            <option value="2" data-days="28">February</option>
+                            <option value="3" data-days="31">March</option>
+                            <option value="4" data-days="30">April</option>
+                            <option value="5" data-days="31">May</option>
+                            <option value="6" data-days="30">June</option>
+                            <option value="7" data-days="31">July</option>
+                            <option value="8" data-days="31">August</option>
+                            <option value="9" data-days="30">September</option>
+                            <option value="10" data-days="31">October</option>
+                            <option value="11" data-days="30">November</option>
+                            <option value="12" data-days="31">December</option>
+                        </select>
+                    </div>
+
+                    <div>
+                        <label for="daysWorked">Days Worked</label>
+                        <input id="daysWorked" name="daysWorked" type="number" min="0" max="31" step="1" required />
+                    </div>
+                </div>
+
+                <div class="field">
+                    <label for="salary">Monthly Salary (Rs)</label>
+                    <input id="salary" name="salary" type="number" min="0" step="0.01" required />
+                </div>
+
+                <div class="actions">
+                    <button type="button" id="generateBtn">Generate Payroll</button>
+                    <button type="button" id="resetBtn" class="muted">Reset</button>
+                </div>
+            </form>
+
+            <section id="results" class="card" aria-hidden="true">
+                <h2>Payroll Result</h2>
+                <div class="table-wrap">
+                    <table id="resultTable">
+                        <thead>
+                            <tr>
+                                <th>Name</th>
+                                <th>Month</th>
+                                <th>Days Worked</th>
+                                <th>Gross Pay (Rs)</th>
+                                <th>Deductions (Rs)</th>
+                                <th>Net Pay (Rs)</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <!-- Payroll result rows will be inserted here dynamically by JavaScript -->
+                        </tbody>
+                        <tfoot>
+                            <!-- In future, if I wanna show totals or summary rows -->
+                        </tfoot>
+                    </table>
+                </div>
+            </section>
+        </main>
+
+        <footer class="footer">
+            <small>© 2025 Payroll Management System</small>
+        </footer>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
