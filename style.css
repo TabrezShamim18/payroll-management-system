@@ -39,6 +39,22 @@ body {
     font-size: 1.4rem;
 }
 
+.header {
+    margin-bottom: 3rem;
+}
+
+.footer {
+    margin-top: 3rem;
+}
+
+#payrollForm {
+    background: var(--card);
+    border-radius: 12px;
+    padding: 16px;
+    box-shadow: 0 6px 18px rgba(2, 6, 23, 0.06);
+    margin-bottom: 3rem;
+}
+
 .card {
     background: var(--card);
     border-radius: 12px;
@@ -75,9 +91,9 @@ select {
 
 .actions {
     display: flex;
-    gap: 10px;
+    gap: 1rem;
     justify-content: center;
-    margin-top: 12px;
+    margin-top: 1rem;
 }
 
 button {
@@ -128,7 +144,7 @@ th {
     font-weight: 600;
 }
 
-@media (max-width: 720px) {
+@media (max-width: 768px) {
     .two-col {
         flex-direction: column;
     }
